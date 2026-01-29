@@ -11,7 +11,9 @@ Credentials for 2 test users have been created, with the {email}/{password} belo
 _user1@example.com / P@ssw0rd123!_
 _user2@example.com / W0rdp@ss123!_
 
-Your can also register a new user on ``
+Login at `http://localhost:8080/login`
+
+Your can also register a new user on `http://localhost:3000/register`
 
 ### Backend
 
